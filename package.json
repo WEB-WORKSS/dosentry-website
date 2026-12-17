@@ -1,0 +1,12 @@
+{
+  "name": "dosentry-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public website and in-browser demo for Dosentry",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node serve.mjs 4335"
+  },
+  "engines": { "node": ">=18" }
+}
