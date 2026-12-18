@@ -577,3 +577,4 @@ td.num, th.num { text-align: right; }
 .match.hit { background: var(--risk-bg); color: #7d1a12; }
 .match.miss { background: var(--ok-bg); color: #0f5a39; }
 .counts .c-n b { color: var(--ink); } .counts .c-r b { color: var(--risk); } .counts .c-g b { color: var(--warn); }
+.ledger.cost th { overflow-wrap: anywhere; }
