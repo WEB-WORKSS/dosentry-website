@@ -8,7 +8,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
 
 | Item | Current value | Why it matters |
 |---|---|---|
-| **Founders** | none yet | Not given yet. Until founders are added, the home page and About (`#team`) show only the company email, and no person is named anywhere. Add each founder's name and title (and optionally a LinkedIn URL, photo and short bio). |
+| **Founders** | Afolabi Khalid, Founder & CEO | You named the founder; the title "Founder & CEO" is my default, so correct it if needed. Add anyone else who should be listed. The name appears on the home page, About (`#team`), the footer and the structured data. A LinkedIn URL, photo and short bio are optional; add them in `src/config.json`. |
 | **Name** | Dosentry | A trademark and company-name check is still advisable. |
 | **Domain** | `getdosentry.site` | A registrar check showed `dosentry.site` is **taken**. `getdosentry.site` was **available**, is a working value and has **not been bought**. Buy it, or give me the domain you will use. It should match the email on your AWS application. |
 | **Business email** | `hello@getdosentry.site` | A working value only. It must be a real mailbox on that domain. |
