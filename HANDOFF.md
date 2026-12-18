@@ -10,8 +10,8 @@ Change these in `src/config.json`, then run `node build.mjs`.
 |---|---|---|
 | **Founders** | Afolabi Khalid, Founder & CEO | You named the founder; the title "Founder & CEO" is my default, so correct it if needed. Add anyone else who should be listed. The name appears on the home page, About (`#team`), the footer and the structured data. A LinkedIn URL, photo and short bio are optional; add them in `src/config.json`. |
 | **Name** | Dosentry | A trademark and company-name check is still advisable. |
-| **Domain** | `getdosentry.site` | A registrar check showed `dosentry.site` is **taken**. `getdosentry.site` was **available**, is a working value and has **not been bought**. Buy it, or give me the domain you will use. It should match the email on your AWS application. |
-| **Business email** | `hello@getdosentry.site` | A working value only. It must be a real mailbox on that domain. |
+| **Domain** | `dosentry.site` | You confirmed on 18 Dec 2026 that you own `dosentry.site` (registered outside the Spaceship and Vercel accounts connected here). Its DNS already points `www` at a Vercel project in another Vercel account, which has no working certificate yet, so browsers show a privacy warning. Connect the domain to the Vercel project that serves this site. It should match the email on your AWS application. |
+| **Business email** | `hello@dosentry.site` | A working value only. It must be a real mailbox on that domain. |
 | **Company LinkedIn** | none | The concept mentions one, but it could not be verified, so none is linked. Add the URL once you have confirmed it. |
 | **Legal entity and country** | none | These are shown once provided. Until a country is set, the Terms have no governing-law clause. |
 
@@ -70,7 +70,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
 
 Every page and all the metadata read from `config.json`. These facts are the same everywhere:
 
-- Dosentry · www.getdosentry.site · hello@getdosentry.site
+- Dosentry · www.dosentry.site · hello@dosentry.site
 - founded 2026 · product in development · no customers · first market Nigeria
 - AWS services proposed only · prices not set · the pharmacist decides
 
